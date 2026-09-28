@@ -1,4 +1,4 @@
-# Prick Self Custody Wallet
+# HUHU Self Custody Wallet
 
 > A self-custody wallet engineered for uncompromising security and lightning-fast trading.
 
@@ -10,14 +10,14 @@
 
 ## Overview
 
-Prick Wallet is a non-custodial crypto wallet built for traders who demand both ironclad security and execution speed. Your keys never leave your device, and your trades never wait in line. Designed from the ground up for active on-chain traders, Prick combines hardware-grade key management with a high-performance trading engine optimized for sub-second order routing.
+HUHU Wallet is a non-custodial crypto wallet built for traders who demand both ironclad security and execution speed. Your keys never leave your device, and your trades never wait in line. Designed from the ground up for active on-chain traders, HUHU combines hardware-grade key management with a high-performance trading engine optimized for sub-second order routing.
 
 **You own your keys. You own your trades. No middlemen, no custodians, no compromises.**
 
 ## Key Features
 
 ### 🔐 Security First
-- **True self-custody** — Private keys are generated and stored locally; Prick servers never see them
+- **True self-custody** — Private keys are generated and stored locally; HUHU servers never see them
 - **Hardware wallet support** — Native integration with Ledger, Trezor, and other major hardware devices
 - **Encrypted local storage** — AES-256 encryption with a user-defined passphrase
 - **Biometric unlock** — Face ID, Touch ID, and Android biometric authentication
@@ -68,15 +68,15 @@ npm start
 
 ## Quick Start
 
-1. **Install** Prick on your platform of choice.
+1. **Install** HUHU on your platform of choice.
 2. **Create a wallet** or import an existing one using a seed phrase or hardware device.
-3. **Back up your seed phrase** — write it down and store it offline. Prick cannot recover it for you.
+3. **Back up your seed phrase** — write it down and store it offline. HUHU cannot recover it for you.
 4. **Fund your wallet** by sending crypto to your address or bridging from another chain.
 5. **Start trading** — connect to any DApp or use the built-in swap interface.
 
 ## Architecture
 
-Prick is built on a modular, security-focused architecture:
+HUHU is built on a modular, security-focused architecture:
 
 \`\`\`
 ┌─────────────────────────────────────────────────┐
@@ -97,7 +97,7 @@ Prick is built on a modular, security-focused architecture:
 
 ## Security
 
-Security is the foundation of Prick, not an afterthought.
+Security is the foundation of HUHU, not an afterthought.
 
 - **Audits** — Audited by [Firm A] and [Firm B]; reports available in `/audits`
 - **Bug bounty** — Up to $250,000 for critical vulnerabilities. See [SECURITY.md](./SECURITY.md)
@@ -133,18 +133,18 @@ npm run dev
 
 ## License
 
-Prick is released under the [MIT License](./LICENSE).
+HUHU is released under the [MIT License](./LICENSE).
 
 ## Disclaimer
 
-Prick is non-custodial software. You are solely responsible for the security of your seed phrase and private keys. Lost keys cannot be recovered. Cryptocurrency trading involves substantial risk; never trade more than you can afford to lose. Prick is provided "as is" without warranty of any kind.
+HUHU is non-custodial software. You are solely responsible for the security of your seed phrase and private keys. Lost keys cannot be recovered. Cryptocurrency trading involves substantial risk; never trade more than you can afford to lose. HUHU is provided "as is" without warranty of any kind.
 
 ## Links
 
-- 🌐 Website: [bob.io](https://Prick.io)
-- 📖 Docs: [docs.bob.io](https://docs.Prick.io)
-- 🐦 Twitter: [@bob](https://twitter.com/Prick)
-- 💬 Discord: [discord.gg/bob](https://discord.gg/Prick)
+- 🌐 Website: [bob.io](https://HUHU.io)
+- 📖 Docs: [docs.bob.io](https://docs.HUHU.io)
+- 🐦 Twitter: [@bob](https://twitter.com/HUHU)
+- 💬 Discord: [discord.gg/bob](https://discord.gg/HUHU)
 - 📧 Contact: hello@bob.io
 
 ---
